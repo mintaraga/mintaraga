@@ -24,8 +24,23 @@ Based in Yogyakarta, Indonesia (UTC+7). I have 20+ years of software engineering
 
 I prioritize correctness, simplicity, observability, and maintainability. In financial systems, reliable outcomes matter more than unnecessary architectural complexity.
 
-Most of my professional work is in private repositories. This profile will feature independent technical examples using original code and synthetic data.
+## Featured technical project
+
+### [Payment Webhook Service](https://github.com/mintaraga/payment-webhook-service)
+
+[![Tests](https://github.com/mintaraga/payment-webhook-service/actions/workflows/tests.yml/badge.svg)](https://github.com/mintaraga/payment-webhook-service/actions/workflows/tests.yml)
+
+An independent Laravel 12 reference implementation of authenticated, idempotent payment webhook ingestion. It demonstrates:
+
+- Raw-body HMAC verification, timestamp validation, and fail-closed request handling.
+- Database-enforced event and payment uniqueness, transactional rollback, and replay/conflict handling.
+- Integer minor-unit amounts and automated feature tests across SQLite and PostgreSQL.
+
+[Architecture, API examples, and design trade-offs](https://github.com/mintaraga/payment-webhook-service#readme) · [CI runs](https://github.com/mintaraga/payment-webhook-service/actions)
+
+Most of my professional work is in private repositories. This independent demo uses a fictional webhook contract and synthetic data; it is not a production integration and contains no employer source code or real provider credentials.
 
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/mintaraga)
+
